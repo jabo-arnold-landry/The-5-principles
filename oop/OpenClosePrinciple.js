@@ -29,4 +29,13 @@ but a given floor can have all the same properties even more of the normal house
 => My intuition is telling me that this a good example of an open/close principle, instead of modifying our house structure we can extend it to apartment and then in the apartment class we add more properties so the house remains the same structure
 */
 
-
+//correction of the ocp anti-pattern
+class ApartmentForRichPeople extends House {
+  constructor() {
+    super(3);
+  }
+  room1() {}
+  kitchen() {}
+  jacuzzi() {}
+  balcony() {}
+}
