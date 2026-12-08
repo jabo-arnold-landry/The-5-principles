@@ -24,4 +24,33 @@ class MiApartment extends House {
   }
 }
 
+//correction
+class BackyardForBigPlaces {
+  parking() {
+    return "These one are from 2000 km square and above!";
+  }
+}
+class ApartmentForRichPeople extends BackyardForBigPlaces {
+  constructor() {
+    super(3);
+  }
 
+  jacuzzi() {}
+
+  balcony() {
+    return "this a balcony";
+  }
+}
+
+class CommercialBuilding extends BackyardForBigPlaces {
+  parking() {
+    return "this is parking";
+  }
+}
+
+const myHome = new House();
+const myAppartment = new ApartmentForRichPeople();
+const commercial = new CommercialBuilding();
+// console.log(myHome.backYard());
+console.log(myAppartment.parking());
+console.log(commercial.parking());
